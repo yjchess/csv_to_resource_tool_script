@@ -1,0 +1,11 @@
+Enum_Value,Enum_Name (meta),Food_Cost,Gold_Cost,HP,Description,Abilities (meta),Abilities_Enums,food_gain,gold_gain,phases
+0,FARM,50,0,15,"Farmland that produces food for soldiers. Crops must be seeded, watered and gathered for a total of 60 food.",,,"[0,0,60]","[0,0,0]","[farm, farm_seeded, farm_cropped]"
+1,GOLDMINE,,,15,Allows peasants to mine 10 gold.,,,0,10,
+2,OUTPOST,10,0,20,Provides vision over a certain area,,,,,
+3,BARRACKS,30,0,15,The training facility for melee soldiers.,"[train_warrior, train_axeman, train_elite_swordsman, train_beserker, train_paladin]","[231,241,251,252,261]",,,
+4,ARCHERY_RANGE,15,15,15,The training facility for ranged units.,"[train_archer, train_crossbowman, train_ranged_specialist, train_skirmisher_specialist, train_assassin]","[232,242,253,254,262]",,,
+5,STABLES,20,20,15,The training facility for mounted units.,"[train_cavalry_warrior, train_calvary_archer, train_knight, train_ranged_knight, train_griffin]","[233,243,255,256,263]",,,
+6,LIBRARY,0,30,15,"Unlock Skills using food, gold and time.",,,,,
+7,BLACKSMITH,0,20,15,Upgrade the weapons and armor of your units.,,,,,
+8,CASTLE,,,15,The Head Quarters of your base. Can be upgraded.,,,,,
+,,,,(Update),,,,,,

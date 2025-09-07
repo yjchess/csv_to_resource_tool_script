@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="Building_Stats" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://Building/Building_Stats.gd" id="1_r7sc6"]
+
+[resource]
+script = ExtResource("1_r7sc6")
+building_types = Array[int]([0])
+building_enum = 7
+building_name = "barracks"
+cost = {
+"food": 0,
+"gold": 20
+}
+health = 15
+base_path = "res://assets/human/buildings/"
+description = "Upgrade the weapons and armor of your units."
+sprite_scale = Vector2(1, 1)
+sprite_offset = Vector2(0, 0)
+abilities = []

@@ -1,0 +1,48 @@
+[gd_resource type="Resource" script_class="Gatherable_Building_Stats" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://Building/Gatherable_Building_Stats.gd" id="1_m826v"]
+
+[resource]
+script = ExtResource("1_m826v")
+has_phases = true
+max_phase = 0
+phases = {
+0: {
+"gatherable_resources": {
+"food": 0,
+"gold": 0
+},
+"phase_sprite": "farm.png"
+},
+1: {
+"gatherable_resources": {
+"food": 0,
+"gold": 0
+},
+"phase_sprite": "farm_seeded.png"
+},
+2: {
+"gatherable_resources": {
+"food": 10,
+"gold": 0
+},
+"phase_sprite": "farm_cropped.png"
+}
+}
+gatherable_resources = {
+"food": 0,
+"gold": 10
+}
+building_types = Array[int]([0])
+building_enum = 1
+building_name = "barracks"
+cost = {
+"food": 0,
+"gold": 0
+}
+health = 15
+base_path = "res://assets/human/buildings/"
+description = "Allows peasants to mine 10 gold."
+sprite_scale = Vector2(1, 1)
+sprite_offset = Vector2(0, 0)
+abilities = []

@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="Building_Stats" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://Building/Building_Stats.gd" id="1_lglm2"]
+
+[resource]
+script = ExtResource("1_lglm2")
+building_types = Array[int]([0])
+building_enum = 4
+building_name = "barracks"
+cost = {
+"food": 15,
+"gold": 15
+}
+health = 15
+base_path = "res://assets/human/buildings/"
+description = "The training facility for ranged units."
+sprite_scale = Vector2(1, 1)
+sprite_offset = Vector2(0, 0)
+abilities = [232, 242, 253, 254, 262]

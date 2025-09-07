@@ -1,0 +1,41 @@
+[gd_resource type="Resource" script_class="Gatherable_Building_Stats" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://Building/Gatherable_Building_Stats.gd" id="1_4cmux"]
+
+[resource]
+script = ExtResource("1_4cmux")
+has_phases = true
+max_phase = 2
+phases = {
+0: {
+"gatherable_resources": {
+"food": 0,
+"gold": 0,
+"phase_sprite": "farm"
+}
+},
+1: {
+"gatherable_resources": {
+"food": 0,
+"gold": 0,
+"phase_sprite": "farm_seeded"
+}
+}
+}
+gatherable_resources = {
+"food": 0,
+"gold": 0
+}
+building_types = Array[int]([0])
+building_enum = 0
+building_name = "barracks"
+cost = {
+"food": 50,
+"gold": 0
+}
+health = 15
+base_path = "res://assets/human/buildings/"
+description = "Farmland that produces food for soldiers. Crops must be seeded, watered and gathered for a total of 60 food."
+sprite_scale = Vector2(1, 1)
+sprite_offset = Vector2(0, 0)
+abilities = []
